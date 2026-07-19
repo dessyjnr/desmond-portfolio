@@ -1,4 +1,4 @@
-import Navbar from "@/components/Navbar";
+import Navbar from "./components/Navbar";
 
 export default function Home() {
   return (
@@ -8,7 +8,7 @@ export default function Home() {
       <main className="min-h-screen bg-[#050816] text-white">
         <section className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
           <h1 className="text-5xl font-extrabold md:text-7xl">
-            Hi, I'm <span className="text-blue-500">Desmond</span>
+            Hi, I&apos;m <span className="text-blue-500">Desmond</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg text-gray-300">
