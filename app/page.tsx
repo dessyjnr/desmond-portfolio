@@ -7,7 +7,7 @@ import Skills from "./components/skills";
 import Projects from "./public/projects";
 import contact from "./components/contacts";
 import Contact from "./components/contacts";
-
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
@@ -58,6 +58,7 @@ export default function Home() {
     <Skills />
     <Projects />
     <Contact />
+    <Footer />
       </main>
     </>
   );
