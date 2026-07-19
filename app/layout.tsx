@@ -4,8 +4,9 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
-  title: "Desmond | Web Developer",
-  description: "Portfolio of Desmond, web developer.",
+  title: "Desmond | Cybersecurity Student & Web Developer",
+  description:
+    "Desmond's portfolio showcasing web development projects, cybersecurity skills, and modern web applications.",
 };
 
 export default function RootLayout({
