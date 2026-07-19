@@ -2,6 +2,12 @@
 
 import { motion } from "framer-motion";
 import Navbar from "./components/Navbar";
+import About from "./components/about";
+import Skills from "./components/skills";
+import Projects from "./public/projects";
+import contact from "./components/contacts";
+import Contact from "./components/contacts";
+
 
 export default function Home() {
   return (
@@ -48,6 +54,10 @@ export default function Home() {
     </button>
   </motion.div>
 </section>
+    <About />
+    <Skills />
+    <Projects />
+    <Contact />
       </main>
     </>
   );
